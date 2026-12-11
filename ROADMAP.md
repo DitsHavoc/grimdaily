@@ -6,11 +6,15 @@
 ## v0.2.0 — implemented in source
 - 84 draft puzzles and expanded candidate catalogue
 - Dated stable daily rotation and practice isolation
-## v0.3 — planned
-- Fact-check bank and add source metadata; further expansion
-- Unit attribute matching, connections and sudden death modes
-- Archive and accessibility review
+## v0.3.0 — implemented in source
+- Sector Conquest daily tactical board and training, supply and territory control
+- Original graphical interface, separate saved progress, shareable board
 ## v0.4 — planned
+- Fact-check bank and add source metadata; further expansion
+- Vox Decoder, Orbital Strike, Minefield and Auspex attribute matching; prioritise distinct game loops
+- Later: Void Expedition, Crusade deckbuilding, Galactic Dominion, achievements and collection progression
+- Archive and accessibility review
+## v0.5 — planned
 - Optional accounts, club leaderboards, admin question editor
 - Privacy review, original or licensed visual puzzles
 ## v1.0 — planned
