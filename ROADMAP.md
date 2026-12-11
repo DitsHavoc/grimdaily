@@ -9,6 +9,9 @@
 ## v0.3.0 — implemented in source
 - Sector Conquest daily tactical board and training, supply and territory control
 - Original graphical interface, separate saved progress, shareable board
+## v0.3.1 — implemented in source
+- Model Detective visual reveal engine and local practice photo loader
+- Public daily catalogue awaits image clearance; target 500 actual miniatures/box images
 ## v0.4 — planned
 - Fact-check bank and add source metadata; further expansion
 - Vox Decoder, Orbital Strike, Minefield and Auspex attribute matching; prioritise distinct game loops
@@ -16,7 +19,7 @@
 - Archive and accessibility review
 ## v0.5 — planned
 - Optional accounts, club leaderboards, admin question editor
-- Privacy review, original or licensed visual puzzles
+- Privacy review, licensed visual puzzles including Retrohammer and Sprue Detective
 ## v1.0 — planned
 - Public launch, custom domain, SEO and commercial IP review
 - Advertising only after approval; no assumption of permission
