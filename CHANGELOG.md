@@ -1,4 +1,9 @@
 # Changelog
+## 0.3.2 — 2026-12-11
+- Corrected stale JS/CSS version query strings and isolated optional game initialization from core quiz error handling.
+- Added diagnostic console errors. Existing progress unchanged.
+- Browser verification pending.
+
 ## 0.3.1 — 2026-12-11
 - Added Model Detective progressive photo scans, typo-tolerant guesses and private local practice.
 - Public daily image mode remains disabled until approved images are available; no official images copied or hotlinked.
