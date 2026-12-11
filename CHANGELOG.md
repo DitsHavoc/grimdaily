@@ -1,4 +1,9 @@
 # Changelog
+## 0.3.1 — 2026-12-11
+- Added Model Detective progressive photo scans, typo-tolerant guesses and private local practice.
+- Public daily image mode remains disabled until approved images are available; no official images copied or hotlinked.
+- Updated project documentation and roadmap. Browser verification pending.
+
 ## 0.3.0 — 2026-12-11
 - Added Sector Conquest: daily 5x5 tactical territory game, training, supply, multiple-choice encounters and shareable results.
 - Added original graphical board and game selector; preserved four quiz modes and their saved progress.
