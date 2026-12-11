@@ -1,5 +1,5 @@
 # GrimDaily — project specification
-Version: 0.3.1 (prototype; deployment status tracked in Render)
+Version: 0.3.2 (prototype; deployment status tracked in Render)
 
 ## Purpose
 Independent tabletop gaming destination, initially Warhammer 40,000. Combine knowledge, tactics, deduction and progression; avoid becoming just another trivia site. Short daily puzzles, unlimited practice, repeat visits, shareable results. Aim for low-cost operation and eventual advertising or sponsorship revenue.
@@ -31,3 +31,6 @@ Classic game inspirations: Mastermind (Vox Decoder), Battleship (Orbital Strike)
 
 ## Model Detective (v0.3.1)
 Use real painted miniature photographs or official box art, never generic/AI substitutes. Five progressive zoom, saturation and scanline stages, free-text guessing with existing typo resolver, optional skip, final reveal. Local practice accepts image files and model names/aliases, stays in browser memory (no uploads, no retention after reload); a friend can set up a session. Public daily mode is implemented but disabled until approved photos exist. Catalogue schema: id, answer, aliases, faction, src, source, credit, permission, cropX/cropY. Only publicly cleared photos may enter the approved array; record evidence and commercial scope before enabling monetisation. Official GW product photos and box art are preferred but permission not yet obtained; terms https://www.warhammer-community.com/en-gb/terms-of-use/. Photographer permission alone does not necessarily clear underlying miniature IP. Target 500 verified images eventually, then Retrohammer and Sprue Detective. Keep image data separate from quiz rotation. No changes to existing question data or saved progress. Browser testing pending.
+
+## Reliability (v0.3.2)
+Version asset URLs on every release (JS and CSS, not only footer). Optional game initialization is isolated so failures cannot disable daily quizzes. Log actual initialization errors. Suspected v0.3.1 regression was mixed cached assets, not confirmed by browser logs.
