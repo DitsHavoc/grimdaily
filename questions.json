@@ -1,0 +1,187 @@
+[
+  {
+    "id": "character-1",
+    "mode": "character",
+    "answer": "Trazyn the Infinite",
+    "aliases": [
+      "Trazyn"
+    ],
+    "clues": [
+      "I collect relics rather than destroy them.",
+      "Living beings can become exhibits in my collection.",
+      "My kind traded flesh for metal.",
+      "My museum is on Solemnace.",
+      "I am called the Infinite."
+    ]
+  },
+  {
+    "id": "character-2",
+    "mode": "character",
+    "answer": "Roboute Guilliman",
+    "aliases": [
+      "Guilliman"
+    ],
+    "clues": [
+      "I am known for organisation and administration.",
+      "My home is associated with Ultramar.",
+      "I wrote a famous guide to military organisation.",
+      "I am a loyalist primarch.",
+      "I lead the Ultramarines in their founding history."
+    ]
+  },
+  {
+    "id": "character-3",
+    "mode": "character",
+    "answer": "Abaddon the Despoiler",
+    "aliases": [
+      "Abaddon"
+    ],
+    "clues": [
+      "I lead forces united by a long war.",
+      "I once served a primarch who rebelled.",
+      "My campaigns are called Black Crusades.",
+      "I command the Black Legion.",
+      "My title is the Despoiler."
+    ]
+  },
+  {
+    "id": "unit-4",
+    "mode": "unit",
+    "answer": "Canoptek Wraiths",
+    "aliases": [
+      "Wraiths",
+      "Canoptek Wraith"
+    ],
+    "clues": [
+      "I am a construct rather than a living soldier.",
+      "I belong to an ancient machine civilisation.",
+      "I move with unusual agility.",
+      "I can pass through solid obstacles in the lore.",
+      "My name suggests a ghost."
+    ]
+  },
+  {
+    "id": "unit-5",
+    "mode": "unit",
+    "answer": "Terminator Squad",
+    "aliases": [
+      "Terminators",
+      "Terminator"
+    ],
+    "clues": [
+      "I wear extremely heavy armour.",
+      "I belong to an elite group of Space Marines.",
+      "I can fight in confined boarding actions.",
+      "My armour is also called Tactical Dreadnought armour.",
+      "My name begins with Terminator."
+    ]
+  },
+  {
+    "id": "unit-6",
+    "mode": "unit",
+    "answer": "Ork Boyz",
+    "aliases": [
+      "Boyz",
+      "Ork Boys"
+    ],
+    "clues": [
+      "I often fight in large groups.",
+      "I favour violence and crude weapons.",
+      "I am green.",
+      "I belong to the Orks.",
+      "My name is a slang plural for boys."
+    ]
+  },
+  {
+    "id": "weapon-7",
+    "mode": "weapon",
+    "answer": "Gauss Flayer",
+    "aliases": [
+      "Gauss flayer"
+    ],
+    "clues": [
+      "I am associated with an ancient alien civilisation.",
+      "I strip matter away from targets.",
+      "I am used by Necron infantry.",
+      "I am a common weapon of Necron Warriors.",
+      "My name combines Gauss and a word for stripping skin."
+    ]
+  },
+  {
+    "id": "weapon-8",
+    "mode": "weapon",
+    "answer": "Chainsword",
+    "aliases": [
+      "Chain sword"
+    ],
+    "clues": [
+      "I am usually held in one hand.",
+      "I use moving teeth.",
+      "I am a close combat weapon.",
+      "Space Marines often wield me.",
+      "I resemble a sword crossed with a chainsaw."
+    ]
+  },
+  {
+    "id": "weapon-9",
+    "mode": "weapon",
+    "answer": "Boltgun",
+    "aliases": [
+      "Bolter",
+      "Bolt gun"
+    ],
+    "clues": [
+      "I fire explosive projectiles.",
+      "I am an iconic infantry weapon.",
+      "My ammunition is called bolts.",
+      "I am closely associated with Space Marines.",
+      "I am also called a bolter."
+    ]
+  },
+  {
+    "id": "faction-10",
+    "mode": "faction",
+    "answer": "Necrons",
+    "aliases": [
+      "Necron"
+    ],
+    "clues": [
+      "My origins predate humanity.",
+      "My civilisation is organised into dynasties.",
+      "My armies awaken from tomb worlds.",
+      "My people underwent biotransference.",
+      "My warriors have metallic skeletal bodies."
+    ]
+  },
+  {
+    "id": "faction-11",
+    "mode": "faction",
+    "answer": "Tyranids",
+    "aliases": [
+      "Tyranid"
+    ],
+    "clues": [
+      "I approach from outside the galaxy.",
+      "I consume biomass.",
+      "My forces are organised into hive fleets.",
+      "My organisms communicate through a hive mind.",
+      "Genestealers are associated with me."
+    ]
+  },
+  {
+    "id": "faction-12",
+    "mode": "faction",
+    "answer": "Adeptus Mechanicus",
+    "aliases": [
+      "Admech",
+      "Mechanicus"
+    ],
+    "clues": [
+      "I preserve and seek ancient technology.",
+      "My organisation has a religious relationship with machinery.",
+      "Mars is central to my identity.",
+      "My soldiers include Skitarii.",
+      "I worship the Machine God."
+    ]
+  }
+]
