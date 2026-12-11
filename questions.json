@@ -183,5 +183,1187 @@
       "My soldiers include Skitarii.",
       "I worship the Machine God."
     ]
+  },
+  {
+    "id": "character-13",
+    "mode": "character",
+    "answer": "Imotekh the Stormlord",
+    "aliases": [
+      "Imotekh"
+    ],
+    "clues": [
+      "I rose to power during a succession dispute.",
+      "I command the Sautekh dynasty.",
+      "I am known for strategic calculation.",
+      "My title refers to violent weather.",
+      "I am the Stormlord."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-14",
+    "mode": "character",
+    "answer": "Orikan the Diviner",
+    "aliases": [
+      "Orikan"
+    ],
+    "clues": [
+      "I study patterns in time.",
+      "I can manipulate temporal events.",
+      "I was a Necrontyr astrologer.",
+      "I frequently clash with Trazyn.",
+      "My title is the Diviner."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-15",
+    "mode": "character",
+    "answer": "Szarekh",
+    "aliases": [
+      "Silent King"
+    ],
+    "clues": [
+      "I carry responsibility for my people's transformation.",
+      "I left the galaxy for a long exile.",
+      "I returned to confront a threat from beyond it.",
+      "I was the last ruler of the Triarch.",
+      "I am the Silent King."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-16",
+    "mode": "character",
+    "answer": "Illuminor Szeras",
+    "aliases": [
+      "Szeras"
+    ],
+    "clues": [
+      "I pursue the secrets of life.",
+      "My experiments involve living subjects.",
+      "I helped perfect biotransference.",
+      "I am a Necron Cryptek.",
+      "My title is Illuminor."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-17",
+    "mode": "character",
+    "answer": "Lion El'Jonson",
+    "aliases": [
+      "Lion",
+      "El Jonson"
+    ],
+    "clues": [
+      "I grew up on a dangerous forest world.",
+      "I commanded the First Legion.",
+      "My home world was Caliban.",
+      "My sons are the Dark Angels.",
+      "My name refers to a large feline."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-18",
+    "mode": "character",
+    "answer": "Leman Russ",
+    "aliases": [
+      "Russ"
+    ],
+    "clues": [
+      "I was raised on Fenris.",
+      "I commanded the Sixth Legion.",
+      "I am associated with wolves.",
+      "I was known as the Emperor's executioner.",
+      "My name is shared by an Imperial battle tank."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-19",
+    "mode": "character",
+    "answer": "Magnus the Red",
+    "aliases": [
+      "Magnus"
+    ],
+    "clues": [
+      "I sought forbidden knowledge.",
+      "I ruled on Prospero.",
+      "I led the Fifteenth Legion.",
+      "I became a servant of Tzeentch.",
+      "I am a one-eyed red primarch."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-20",
+    "mode": "character",
+    "answer": "Mortarion",
+    "aliases": [
+      "Death Lord"
+    ],
+    "clues": [
+      "I grew up on Barbarus.",
+      "I fought against tyrants who lived in poisonous mountains.",
+      "I led the Death Guard.",
+      "I became a daemon primarch of Nurgle.",
+      "I wield a scythe named Silence."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-21",
+    "mode": "character",
+    "answer": "Angron",
+    "aliases": [
+      "Red Angel"
+    ],
+    "clues": [
+      "I was enslaved as a gladiator.",
+      "Implants inflicted constant agony on me.",
+      "I led the World Eaters.",
+      "I became a daemon primarch of Khorne.",
+      "I am called the Red Angel."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-22",
+    "mode": "character",
+    "answer": "Fulgrim",
+    "aliases": [
+      "Phoenician"
+    ],
+    "clues": [
+      "I was raised on Chemos.",
+      "I pursued perfection.",
+      "I commanded the Third Legion.",
+      "I fell to Slaanesh.",
+      "I am known as the Phoenician."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-23",
+    "mode": "character",
+    "answer": "Ghazghkull Thraka",
+    "aliases": [
+      "Ghazghkull",
+      "Ghaz"
+    ],
+    "clues": [
+      "I survived a serious head injury.",
+      "I rose from the ranks of the Orks.",
+      "I launched invasions of Armageddon.",
+      "I claim to speak for Gork and Mork.",
+      "My full name includes Mag Uruk Thraka."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-24",
+    "mode": "character",
+    "answer": "Eldrad Ulthran",
+    "aliases": [
+      "Eldrad"
+    ],
+    "clues": [
+      "I guide my people through visions of possible futures.",
+      "I am an Aeldari psyker.",
+      "I am associated with Ulthwe.",
+      "I have lived for many centuries.",
+      "I am a famous Farseer."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-25",
+    "mode": "character",
+    "answer": "Commander Farsight",
+    "aliases": [
+      "Farsight",
+      "O'Shovah"
+    ],
+    "clues": [
+      "I led an expedition away from my empire.",
+      "My followers established independent settlements.",
+      "I pilot a red battlesuit.",
+      "I carry the Dawn Blade.",
+      "I lead the Farsight Enclaves."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-26",
+    "mode": "character",
+    "answer": "Commander Shadowsun",
+    "aliases": [
+      "Shadowsun",
+      "O'Shaserra"
+    ],
+    "clues": [
+      "I studied under Puretide.",
+      "I am known for stealth and deception.",
+      "I fight in a specialised battlesuit.",
+      "I command forces of the Tau Empire.",
+      "My name combines darkness and a star."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-27",
+    "mode": "character",
+    "answer": "Yvraine",
+    "aliases": [
+      "The Emissary"
+    ],
+    "clues": [
+      "I have lived several different lives among my people.",
+      "I once fought in the arenas of Commorragh.",
+      "I returned from death.",
+      "I serve Ynnead.",
+      "I lead the Ynnari movement."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-28",
+    "mode": "character",
+    "answer": "Marneus Calgar",
+    "aliases": [
+      "Calgar"
+    ],
+    "clues": [
+      "I govern a famous chapter of Space Marines.",
+      "I am associated with Macragge.",
+      "I wield the Gauntlets of Ultramar.",
+      "I have crossed the Rubicon Primaris.",
+      "I am the Chapter Master of the Ultramarines."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-29",
+    "mode": "character",
+    "answer": "Dante",
+    "aliases": [
+      "Commander Dante"
+    ],
+    "clues": [
+      "I have commanded my chapter for centuries.",
+      "I defended my home system from a hive fleet.",
+      "My armour is golden.",
+      "My mask depicts my primarch.",
+      "I lead the Blood Angels."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "character-30",
+    "mode": "character",
+    "answer": "Belisarius Cawl",
+    "aliases": [
+      "Cawl"
+    ],
+    "clues": [
+      "I have lived for roughly ten millennia.",
+      "I am an Archmagos Dominus.",
+      "I use multiple bodies and memory systems.",
+      "I helped create the Primaris Space Marines.",
+      "My first name is Belisarius."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-31",
+    "mode": "unit",
+    "answer": "Necron Warriors",
+    "aliases": [
+      "Warriors",
+      "Necron Warrior"
+    ],
+    "clues": [
+      "I form the backbone of an ancient army.",
+      "I have little individual personality.",
+      "I can reassemble after being damaged.",
+      "I carry gauss weapons.",
+      "I am the basic infantry of the Necrons."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-32",
+    "mode": "unit",
+    "answer": "Immortals",
+    "aliases": [
+      "Immortal",
+      "Necron Immortals"
+    ],
+    "clues": [
+      "I served as a professional soldier before my transformation.",
+      "I have a robust metallic body.",
+      "I carry gauss or tesla weapons.",
+      "I am elite Necron infantry.",
+      "My name implies I cannot die."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-33",
+    "mode": "unit",
+    "answer": "Canoptek Scarab Swarms",
+    "aliases": [
+      "Scarabs",
+      "Scarab Swarms"
+    ],
+    "clues": [
+      "I am a tiny machine construct.",
+      "I operate in groups.",
+      "I consume and manipulate material.",
+      "I resemble an insect.",
+      "I serve the Necrons as a swarm."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-34",
+    "mode": "unit",
+    "answer": "Doomsday Ark",
+    "aliases": [
+      "DDA"
+    ],
+    "clues": [
+      "I am an open-framed vehicle.",
+      "I hover over the battlefield.",
+      "I belong to the Necrons.",
+      "My principal weapon is a doomsday cannon.",
+      "My name ends with Ark."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-35",
+    "mode": "unit",
+    "answer": "Monolith",
+    "aliases": [
+      "Necron Monolith"
+    ],
+    "clues": [
+      "I am a massive armoured structure.",
+      "I can transport troops through a portal.",
+      "I belong to the Necrons.",
+      "I have a pyramidal silhouette.",
+      "My name means a single large stone."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-36",
+    "mode": "unit",
+    "answer": "Lychguard",
+    "aliases": [
+      "Lych Guard"
+    ],
+    "clues": [
+      "I protect powerful nobles.",
+      "I am made of living metal.",
+      "I wield swords and shields or warscythes.",
+      "I serve Necron royalty.",
+      "My name ends in guard."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-37",
+    "mode": "unit",
+    "answer": "Skorpekh Destroyers",
+    "aliases": [
+      "Skorpekh",
+      "Skorpekhs"
+    ],
+    "clues": [
+      "I am driven by a desire to eliminate organic life.",
+      "I move on three legs.",
+      "I specialise in melee.",
+      "I wield large energy blades.",
+      "I am a type of Necron Destroyer."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-38",
+    "mode": "unit",
+    "answer": "Intercessor Squad",
+    "aliases": [
+      "Intercessors",
+      "Intercessor"
+    ],
+    "clues": [
+      "I am a line infantry unit.",
+      "I belong to the Primaris generation.",
+      "I carry a bolt rifle.",
+      "I fight for Space Marine chapters.",
+      "My name implies intervention."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-39",
+    "mode": "unit",
+    "answer": "Dreadnought",
+    "aliases": [
+      "Space Marine Dreadnought"
+    ],
+    "clues": [
+      "I preserve a grievously wounded warrior.",
+      "I am a walking armoured machine.",
+      "I have served Space Marine chapters for millennia.",
+      "I contain a sarcophagus.",
+      "My name is also used for a class of historical battleship."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-40",
+    "mode": "unit",
+    "answer": "Leman Russ Battle Tank",
+    "aliases": [
+      "Leman Russ",
+      "Russ Tank"
+    ],
+    "clues": [
+      "I am an armoured vehicle with a turret.",
+      "I serve the Astra Militarum.",
+      "I have many weapon variants.",
+      "I am named after a primarch.",
+      "I am a mainstay Imperial battle tank."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-41",
+    "mode": "unit",
+    "answer": "Baneblade",
+    "aliases": [
+      "Baneblade Tank"
+    ],
+    "clues": [
+      "I am a super-heavy armoured vehicle.",
+      "I serve the Imperial Guard.",
+      "I mount several secondary weapons.",
+      "My primary weapon shares my name.",
+      "My name combines bane and blade."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-42",
+    "mode": "unit",
+    "answer": "Hormagaunts",
+    "aliases": [
+      "Hormagaunt"
+    ],
+    "clues": [
+      "I am a small alien organism.",
+      "I attack in large groups.",
+      "I have powerful leaping legs.",
+      "I use scything talons rather than a gun.",
+      "I am a melee gaunt of the Tyranids."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-43",
+    "mode": "unit",
+    "answer": "Carnifex",
+    "aliases": [
+      "Carnifexes"
+    ],
+    "clues": [
+      "I am a heavily armoured alien monster.",
+      "I can be equipped for ranged or melee combat.",
+      "I serve the Hive Mind.",
+      "I am also known as a screamer-killer in one classic form.",
+      "My name is Latin for executioner."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-44",
+    "mode": "unit",
+    "answer": "Genestealers",
+    "aliases": [
+      "Genestealer"
+    ],
+    "clues": [
+      "I infiltrate populations before an invasion.",
+      "I have distinctive clawed limbs.",
+      "I am connected to the Tyranids.",
+      "My victims can produce hybrid descendants.",
+      "My name refers to stolen genetic material."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-45",
+    "mode": "unit",
+    "answer": "Wraithguard",
+    "aliases": [
+      "Wraith Guard"
+    ],
+    "clues": [
+      "I am guided by the soul of a dead warrior.",
+      "I have a tall artificial body.",
+      "I belong to the Aeldari.",
+      "I carry weapons that manipulate the warp.",
+      "My name combines a ghost and a protector."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-46",
+    "mode": "unit",
+    "answer": "Fire Warriors",
+    "aliases": [
+      "Fire Warrior",
+      "Strike Team"
+    ],
+    "clues": [
+      "I am infantry of an alien empire.",
+      "I usually fight at range.",
+      "I belong to a caste dedicated to warfare.",
+      "I wield pulse weapons.",
+      "My caste is named after an element."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-47",
+    "mode": "unit",
+    "answer": "Kroot Carnivores",
+    "aliases": [
+      "Kroot",
+      "Kroot Carnivore"
+    ],
+    "clues": [
+      "I am an alien auxiliary.",
+      "I can acquire traits by consuming other creatures.",
+      "I use rifles with blades.",
+      "I often fight alongside the Tau.",
+      "My species comes from Pech."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "unit-48",
+    "mode": "unit",
+    "answer": "Gretchin",
+    "aliases": [
+      "Grots",
+      "Grot"
+    ],
+    "clues": [
+      "I am smaller than most members of my army.",
+      "I often perform menial tasks.",
+      "I am green and commonly bullied.",
+      "I serve alongside Orks.",
+      "I am also called a Grot."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-49",
+    "mode": "weapon",
+    "answer": "Power Sword",
+    "aliases": [
+      "Power blade"
+    ],
+    "clues": [
+      "I am a melee weapon.",
+      "I surround a blade with an energy field.",
+      "I can cut through heavy armour.",
+      "I am commonly carried by Imperial officers.",
+      "My name combines energy and a sword."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-50",
+    "mode": "weapon",
+    "answer": "Thunder Hammer",
+    "aliases": [
+      "Thunderhammer"
+    ],
+    "clues": [
+      "I am a heavy melee weapon.",
+      "I use an energy field to deliver powerful blows.",
+      "I am often carried by elite Space Marines.",
+      "I am frequently paired with a storm shield.",
+      "My name evokes the sound of a storm."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-51",
+    "mode": "weapon",
+    "answer": "Power Fist",
+    "aliases": [
+      "Powerfist"
+    ],
+    "clues": [
+      "I am worn over a hand.",
+      "I amplify the force of a blow.",
+      "I can crush armour.",
+      "I am often used by Terminators.",
+      "My name combines energy and a clenched hand."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-52",
+    "mode": "weapon",
+    "answer": "Lasgun",
+    "aliases": [
+      "Las gun",
+      "Flashlight"
+    ],
+    "clues": [
+      "I use directed energy.",
+      "I am inexpensive and widely produced.",
+      "I use rechargeable power packs.",
+      "I am standard equipment for many Imperial Guardsmen.",
+      "My name begins with Las."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-53",
+    "mode": "weapon",
+    "answer": "Meltagun",
+    "aliases": [
+      "Melta gun"
+    ],
+    "clues": [
+      "I am designed to defeat heavy armour.",
+      "I am particularly effective at short range.",
+      "I use intense heat.",
+      "I am carried by Imperial special weapon specialists.",
+      "My name suggests turning solids into liquids."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-54",
+    "mode": "weapon",
+    "answer": "Plasma Gun",
+    "aliases": [
+      "Plasmagun"
+    ],
+    "clues": [
+      "I fire extremely hot ionised matter.",
+      "I can endanger my own user.",
+      "I am used by many Imperial armies.",
+      "I have a characteristic glowing coil.",
+      "My name includes a state of matter."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-55",
+    "mode": "weapon",
+    "answer": "Flamer",
+    "aliases": [
+      "Flame thrower",
+      "Flamethrower"
+    ],
+    "clues": [
+      "I am most effective at short range.",
+      "I project burning material.",
+      "I can attack enemies in cover.",
+      "I am associated with the Salamanders.",
+      "My name refers to fire."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-56",
+    "mode": "weapon",
+    "answer": "Lascannon",
+    "aliases": [
+      "Las cannon"
+    ],
+    "clues": [
+      "I am a long-range energy weapon.",
+      "I am designed to penetrate armour.",
+      "I am mounted on vehicles and heavy weapon teams.",
+      "I am more powerful than a lasgun.",
+      "My name ends with cannon."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-57",
+    "mode": "weapon",
+    "answer": "Heavy Bolter",
+    "aliases": [
+      "Heavy boltgun"
+    ],
+    "clues": [
+      "I fire explosive ammunition.",
+      "I am larger than a standard infantry weapon.",
+      "I am used on vehicles and by heavy weapon teams.",
+      "I excel at suppressing infantry.",
+      "My name combines heavy and bolter."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-58",
+    "mode": "weapon",
+    "answer": "Storm Bolter",
+    "aliases": [
+      "Stormbolter"
+    ],
+    "clues": [
+      "I fire explosive projectiles.",
+      "I have two barrels.",
+      "I am commonly associated with Terminator armour.",
+      "I am more compact than a heavy bolter.",
+      "My name includes a weather phenomenon."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-59",
+    "mode": "weapon",
+    "answer": "Gauss Blaster",
+    "aliases": [
+      "Gaussblaster"
+    ],
+    "clues": [
+      "I strip matter from targets.",
+      "I am a Necron weapon.",
+      "I am carried by Immortals.",
+      "I am distinct from the flayer used by Warriors.",
+      "My name combines Gauss with blaster."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-60",
+    "mode": "weapon",
+    "answer": "Tesla Carbine",
+    "aliases": [
+      "Teslacarbine"
+    ],
+    "clues": [
+      "I discharge electrical energy.",
+      "I can generate arcs of lightning.",
+      "I am carried by Necron Immortals.",
+      "I am an alternative to their gauss blaster.",
+      "My name references a famous inventor."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-61",
+    "mode": "weapon",
+    "answer": "Pulse Rifle",
+    "aliases": [
+      "Pulserifle"
+    ],
+    "clues": [
+      "I am an energy-based infantry weapon.",
+      "I am carried by the Fire Caste.",
+      "I belong to the Tau arsenal.",
+      "I have a longer barrel than my carbine counterpart.",
+      "My name contains pulse."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-62",
+    "mode": "weapon",
+    "answer": "Shuriken Catapult",
+    "aliases": [
+      "Shurikencatapult"
+    ],
+    "clues": [
+      "I fire thin discs.",
+      "I use advanced acceleration technology.",
+      "I am a signature Aeldari infantry weapon.",
+      "Guardians commonly carry me.",
+      "My name includes the Japanese word shuriken."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-63",
+    "mode": "weapon",
+    "answer": "Splinter Rifle",
+    "aliases": [
+      "Splinterrifle"
+    ],
+    "clues": [
+      "I fire shards rather than ordinary bullets.",
+      "I use toxins to harm living targets.",
+      "I belong to the Drukhari arsenal.",
+      "Kabalite Warriors commonly carry me.",
+      "My name suggests a small fragment of material."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-64",
+    "mode": "weapon",
+    "answer": "Rokkit Launcha",
+    "aliases": [
+      "Rocket Launcher",
+      "Rokkit Launcher"
+    ],
+    "clues": [
+      "I am a crude ranged weapon.",
+      "I fire explosive rockets.",
+      "I am associated with Ork infantry.",
+      "My name uses deliberately rough spelling.",
+      "My first word is Rokkit."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-65",
+    "mode": "weapon",
+    "answer": "Warscythe",
+    "aliases": [
+      "War scythe"
+    ],
+    "clues": [
+      "I am a two-handed melee weapon.",
+      "I am associated with living metal warriors.",
+      "I carry an energy blade.",
+      "I can be carried by Lychguard.",
+      "My name combines war and a farming implement."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "weapon-66",
+    "mode": "weapon",
+    "answer": "Doomsday Cannon",
+    "aliases": [
+      "Doomsdaycannon"
+    ],
+    "clues": [
+      "I am a powerful ranged energy weapon.",
+      "I belong to the Necron arsenal.",
+      "I am mounted on a large hovering vessel.",
+      "That vessel is called an Ark.",
+      "My name refers to the end of the world."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-67",
+    "mode": "faction",
+    "answer": "Space Marines",
+    "aliases": [
+      "Adeptus Astartes",
+      "Astartes"
+    ],
+    "clues": [
+      "I am an elite military brotherhood.",
+      "My members undergo extensive genetic enhancement.",
+      "I am organised into chapters.",
+      "I am associated with power armour.",
+      "My formal Imperial name is Adeptus Astartes."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-68",
+    "mode": "faction",
+    "answer": "Astra Militarum",
+    "aliases": [
+      "Imperial Guard",
+      "Guard"
+    ],
+    "clues": [
+      "I recruit from countless human worlds.",
+      "I rely on massed infantry and armour.",
+      "I serve the Imperium.",
+      "My tanks include the Leman Russ.",
+      "I was formerly commonly called the Imperial Guard."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-69",
+    "mode": "faction",
+    "answer": "Adepta Sororitas",
+    "aliases": [
+      "Sisters of Battle",
+      "Sororitas"
+    ],
+    "clues": [
+      "I serve a religious institution.",
+      "My warriors are predominantly women.",
+      "I use faith and fire in battle.",
+      "My military orders wear power armour.",
+      "I am commonly called the Sisters of Battle."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-70",
+    "mode": "faction",
+    "answer": "Adeptus Custodes",
+    "aliases": [
+      "Custodes",
+      "Custodians"
+    ],
+    "clues": [
+      "I am a small elite Imperial force.",
+      "My members are individually enhanced.",
+      "I guard the Imperial Palace.",
+      "My armour is traditionally golden.",
+      "I protect the Emperor himself."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-71",
+    "mode": "faction",
+    "answer": "Grey Knights",
+    "aliases": [
+      "Grey Knight"
+    ],
+    "clues": [
+      "I am a highly secretive chapter.",
+      "My warriors are psykers.",
+      "I fight daemonic threats.",
+      "My fortress is on Titan.",
+      "My name refers to a colour and medieval warriors."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-72",
+    "mode": "faction",
+    "answer": "Orks",
+    "aliases": [
+      "Ork"
+    ],
+    "clues": [
+      "I thrive on conflict.",
+      "My society is organised around strength.",
+      "I have a fungal biology.",
+      "I launch great Waaaghs.",
+      "My warriors have green skin."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-73",
+    "mode": "faction",
+    "answer": "Aeldari",
+    "aliases": [
+      "Eldar",
+      "Asuryani",
+      "Craftworld Eldar"
+    ],
+    "clues": [
+      "I once ruled a vast civilisation.",
+      "My people suffered a catastrophic fall.",
+      "Many of us travel on craftworlds.",
+      "We use spirit stones.",
+      "We are also known as Eldar."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-74",
+    "mode": "faction",
+    "answer": "Drukhari",
+    "aliases": [
+      "Dark Eldar"
+    ],
+    "clues": [
+      "I live largely outside ordinary realspace.",
+      "My society is built on predation.",
+      "I raid other worlds for captives.",
+      "My home is Commorragh.",
+      "I was formerly called Dark Eldar."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-75",
+    "mode": "faction",
+    "answer": "Tau Empire",
+    "aliases": [
+      "T'au Empire",
+      "Tau",
+      "T'au"
+    ],
+    "clues": [
+      "I am a relatively young interstellar civilisation.",
+      "I recruit alien auxiliaries.",
+      "My society is divided into castes.",
+      "I make extensive use of battlesuits.",
+      "I promote the Greater Good."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-76",
+    "mode": "faction",
+    "answer": "Genestealer Cults",
+    "aliases": [
+      "GSC",
+      "Genestealer Cult"
+    ],
+    "clues": [
+      "I grow in secret within industrial societies.",
+      "My followers include human-alien hybrids.",
+      "I prepare populations for an arriving alien force.",
+      "I often repurpose mining equipment.",
+      "I worship a many-armed emperor."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-77",
+    "mode": "faction",
+    "answer": "Chaos Space Marines",
+    "aliases": [
+      "CSM",
+      "Heretic Astartes"
+    ],
+    "clues": [
+      "I descend from genetically enhanced warriors.",
+      "Many of my forces rebelled during a great civil war.",
+      "I worship or exploit the powers of Chaos.",
+      "I often fight in warbands.",
+      "I am also called the Heretic Astartes."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-78",
+    "mode": "faction",
+    "answer": "Death Guard",
+    "aliases": [
+      "Deathguard"
+    ],
+    "clues": [
+      "I originated as a legion of Space Marines.",
+      "I specialise in endurance and attrition.",
+      "I am associated with disease.",
+      "My primarch is Mortarion.",
+      "I follow Nurgle."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-79",
+    "mode": "faction",
+    "answer": "Thousand Sons",
+    "aliases": [
+      "Thousandsons",
+      "TSons"
+    ],
+    "clues": [
+      "I originated as the Fifteenth Legion.",
+      "I rely heavily on sorcery.",
+      "Many of my warriors are dust inside armour.",
+      "My primarch is Magnus.",
+      "I follow Tzeentch."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-80",
+    "mode": "faction",
+    "answer": "World Eaters",
+    "aliases": [
+      "Worldeaters"
+    ],
+    "clues": [
+      "I originated as the Twelfth Legion.",
+      "My warriors are associated with implanted devices.",
+      "I favour brutal close combat.",
+      "My primarch is Angron.",
+      "I follow Khorne."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-81",
+    "mode": "faction",
+    "answer": "Emperor's Children",
+    "aliases": [
+      "Emperors Children",
+      "EC"
+    ],
+    "clues": [
+      "I originated as the Third Legion.",
+      "I once pursued perfection.",
+      "I am associated with sensory excess.",
+      "My primarch is Fulgrim.",
+      "I follow Slaanesh."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-82",
+    "mode": "faction",
+    "answer": "Leagues of Votann",
+    "aliases": [
+      "Votann",
+      "Kin"
+    ],
+    "clues": [
+      "I am a civilisation of hardy miners and explorers.",
+      "I rely on ancient ancestor cores.",
+      "I refer to my people as Kin.",
+      "I have advanced technology and strong holds.",
+      "My name includes the title of my ancestor intelligences."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-83",
+    "mode": "faction",
+    "answer": "Imperial Knights",
+    "aliases": [
+      "Knights",
+      "Imperial Knight"
+    ],
+    "clues": [
+      "I fight in towering mechanical suits.",
+      "My pilots belong to noble houses or freeblade traditions.",
+      "My machines are smaller than Titans.",
+      "I fight for the Imperium.",
+      "My name refers to medieval mounted warriors."
+    ],
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "faction-84",
+    "mode": "faction",
+    "answer": "Chaos Knights",
+    "aliases": [
+      "Chaos Knight"
+    ],
+    "clues": [
+      "I fight in towering mechanical suits.",
+      "My pilots may descend from corrupted noble houses.",
+      "I serve the forces of Chaos.",
+      "My smaller machines are called War Dogs.",
+      "I am the corrupted counterpart to Imperial Knights."
+    ],
+    "reviewStatus": "draft"
   }
 ]
