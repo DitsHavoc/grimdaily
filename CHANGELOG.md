@@ -1,4 +1,10 @@
 # Changelog
+## 0.3.0 — 2026-12-11
+- Added Sector Conquest: daily 5x5 tactical territory game, training, supply, multiple-choice encounters and shareable results.
+- Added original graphical board and game selector; preserved four quiz modes and their saved progress.
+- Documented long-term classic-game-inspired design direction.
+- Browser testing pending.
+
 ## 0.2.0 — 2026-12-11
 - Expanded to 84 puzzles (21 per mode) and 197 extra answer candidates.
 - Preserved existing daily schedule through 11 December, new fixed ID schedule from 12 December.
