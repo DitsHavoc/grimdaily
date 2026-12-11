@@ -1,5 +1,5 @@
 # GrimDaily — project specification
-Version: 0.3.0 (prototype; deployment status tracked in Render)
+Version: 0.3.1 (prototype; deployment status tracked in Render)
 
 ## Purpose
 Independent tabletop gaming destination, initially Warhammer 40,000. Combine knowledge, tactics, deduction and progression; avoid becoming just another trivia site. Short daily puzzles, unlimited practice, repeat visits, shareable results. Aim for low-cost operation and eventual advertising or sponsorship revenue.
@@ -27,3 +27,7 @@ Classic game inspirations: Mastermind (Vox Decoder), Battleship (Orbital Strike)
 
 ## Sector Conquest (implemented v0.3.0)
 5x5 offset tactical grid with six-neighbour movement. Attack from left edge or adjacent to captured sectors, spend one of ten supply per attack, correct multiple choice captures the sector, wrong answer blocks it. Connect a continuous captured path left to right to win; supply exhaustion or blocked route loses. Date-seeded board and answers; training independent and unlimited. Separate local storage key grimdaily-conquest-v1:DATE, existing quiz saves unchanged. Excludes four current daily quiz answers. Uses existing draft clues, original CSS graphics and no external assets. Daily board schedule currently depends on pool order; freeze a versioned question pool before subsequent expansions to preserve historic boards. Browser verification pending.
+
+
+## Model Detective (v0.3.1)
+Use real painted miniature photographs or official box art, never generic/AI substitutes. Five progressive zoom, saturation and scanline stages, free-text guessing with existing typo resolver, optional skip, final reveal. Local practice accepts image files and model names/aliases, stays in browser memory (no uploads, no retention after reload); a friend can set up a session. Public daily mode is implemented but disabled until approved photos exist. Catalogue schema: id, answer, aliases, faction, src, source, credit, permission, cropX/cropY. Only publicly cleared photos may enter the approved array; record evidence and commercial scope before enabling monetisation. Official GW product photos and box art are preferred but permission not yet obtained; terms https://www.warhammer-community.com/en-gb/terms-of-use/. Photographer permission alone does not necessarily clear underlying miniature IP. Target 500 verified images eventually, then Retrohammer and Sprue Detective. Keep image data separate from quiz rotation. No changes to existing question data or saved progress. Browser testing pending.
