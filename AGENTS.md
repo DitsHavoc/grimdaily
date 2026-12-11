@@ -7,3 +7,4 @@
 6. Test changed workflows on mobile and desktop, including persistence, UTC rotation and practice isolation.
 7. Update documentation, version and changelog alongside changes. Mark proposed work separately from completed work.
 8. Verify actual deployment status before claiming success. Never invent test results.
+9. Version both script and stylesheet URLs on every release; isolate optional game failures and test core quiz startup with mixed cached assets.
