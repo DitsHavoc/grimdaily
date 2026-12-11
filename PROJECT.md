@@ -1,5 +1,5 @@
 # GrimDaily — project specification
-Version: 0.1.0 (GitHub prototype, deployment pending)
+Version: 0.1.1 (prototype; deployment status tracked in Render)
 
 ## Purpose
 Independent tabletop trivia site, initially Warhammer 40,000. Short daily puzzles, unlimited practice, repeat visits, shareable results. Aim for low-cost operation and eventual advertising or sponsorship revenue.
@@ -8,7 +8,7 @@ Independent tabletop trivia site, initially Warhammer 40,000. Short daily puzzle
 Static HTML/CSS/JavaScript, separate JSON question bank, GitHub repository DitsHavoc/grimdaily, Render static site with automatic deployments. No backend or paid services initially. UTC daily rotation shared across players. Local storage for daily attempts, wins and streaks; version storage schema before future migrations.
 
 ## Current implementation
-Four text-first modes: character, unit, weapon and faction. Five progressive clues per puzzle; exact normalised answer or accepted alias. Daily and practice modes, local progress, statistics, shareable daily results. Mobile-first layout. Starter question bank is small and requires editorial verification before launch. Daily rotation repeats when bank is exhausted. Client-side answers are inspectable; no competitive leaderboard yet.
+Four text-first modes: character, unit, weapon and faction. Five progressive clues per puzzle; normalised answers and aliases with conservative typo tolerance (one edit for 5–8 letters, two for 9+; exact matches take precedence; ambiguous matches rejected). Searchable suggestions from the mode's question bank. Daily and practice modes, local progress, statistics, shareable daily results. Mobile-first layout. Starter question bank is small and requires editorial verification before launch. Daily rotation repeats when bank is exhausted. Client-side answers are inspectable; no competitive leaderboard yet.
 
 ## Design
 Original dark charcoal, antique gold and muted green identity; accessible contrast; mobile-first. No official images, logos or copied rules text. Unofficial fan trivia, no affiliation implied.
