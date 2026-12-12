@@ -14,7 +14,7 @@
 - Public daily catalogue awaits image clearance; target 500 actual miniatures/box images
 ## v0.3.2–0.3.3 — implemented
 - Versioned assets, optional game isolation, quiz tab synchronisation and midnight notice.
-## v0.4.0 — implemented
+## v0.4.0–0.4.1 — implemented
 - Interactive weekly campaign route, daily win tracking, weekly medals, orbital motion and pause control.
 ## Next priorities (proposed)
 1. Protect Sector Conquest against stale tabs and blocked storage. Freeze board pool order before expanding content. Check mobile layouts and mixed assets.

@@ -11,7 +11,7 @@ header{padding-block:12px}
 #motion{font-size:12px;background:transparent;color:var(--muted);padding:8px 12px}
 .hero{isolation:isolate;position:relative;overflow:hidden;border:1px solid #675339;border-radius:14px;margin-bottom:16px;padding:0;background:#09151e}
 .sky,.sky:after{position:absolute;inset:0;z-index:-1}
-.sky{background:url(orbit.svg?v=0.4.0) right center/cover no-repeat;overflow:hidden}
+.sky{overflow:hidden}
 .sky:after{content:"";z-index:2;background:linear-gradient(90deg,#07121bf5,transparent 85%),linear-gradient(transparent 45%,#08141dfc 83%)}
 .radar,.satellite{position:absolute;right:4%;top:47%;width:35%;aspect-ratio:1;border-radius:50%;translate:0 -50%;animation:orbit 17s linear infinite}
 .radar{background:conic-gradient(transparent 78%,#ffda841f 99%,#fedd9180 100%)}
@@ -43,7 +43,7 @@ button{background:#192934;transition:background .18s,border-color .18s}
  .hero .eyebrow{letter-spacing:1px;font-size:9px}
  .hero h1{font-size:clamp(25px,7.8vw,36px)}
  #objective{max-width:69%;font-size:13px}
- .sky{background-size:auto 215px;background-position:right -58px top -10px}
+ .sky svg{position:absolute;width:624px;height:215px;right:-58px;top:-10px}
  .radar,.satellite{width:190px;right:-25px;top:90px}
  #campaign{padding:0 6px 10px}
  .readout{padding-inline:6px;font-size:12px}
@@ -55,3 +55,5 @@ button{background:#192934;transition:background .18s,border-color .18s}
 
 @media(min-width:601px){.radar,.satellite{width:300px;right:calc(20.45% - 150px)}}
 @media(max-width:600px){.radar,.satellite{right:-26px}.hero h1,#objective{text-shadow:0 1px 5px #000}.readout{min-height:44px}}
+
+@media(min-width:601px){.sky svg{position:absolute;inset:0;width:100%;height:100%}}

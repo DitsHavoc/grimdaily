@@ -1,4 +1,6 @@
 # Changelog
+## 0.4.1 — 2026-12-12
+- Embedded the orbital SVG and independent campaign module after live checks showed missing campaign assets.
 ## 0.4.0 — 2026-12-12
 - Added The Ashen Reach, a seven-day campaign derived from existing quiz and Conquest wins. No migration.
 - Original planet and animated orbital display, selectable sectors, weekly medals, clue and sector feedback, saved pause control and reduced motion support.
