@@ -1,4 +1,8 @@
 # Changelog
+## 0.3.3 — 2026-12-12
+- Fixed stale tabs overwriting other quiz wins on sequential guesses. Keep save warnings visible after rendering.
+- Added a UTC date change prompt and corrected singular clue wording.
+- Simulated two tabs, reload, rollover, older markup, practice isolation and all 84 daily answers in Node. Mobile visual QA pending.
 ## 0.3.2 — 2026-12-11
 - Corrected stale JS/CSS version query strings and isolated optional game initialization from core quiz error handling.
 - Added diagnostic console errors. Existing progress unchanged.

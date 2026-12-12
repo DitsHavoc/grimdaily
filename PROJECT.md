@@ -1,5 +1,5 @@
 # GrimDaily — project specification
-Version: 0.3.2 (prototype; deployment status tracked in Render)
+Version: 0.3.3 (prototype; deployment status tracked in Render)
 
 ## Purpose
 Independent tabletop gaming destination, initially Warhammer 40,000. Combine knowledge, tactics, deduction and progression; avoid becoming just another trivia site. Short daily puzzles, unlimited practice, repeat visits, shareable results. Aim for low-cost operation and eventual advertising or sponsorship revenue.
@@ -34,3 +34,6 @@ Use real painted miniature photographs or official box art, never generic/AI sub
 
 ## Reliability (v0.3.2)
 Version asset URLs on every release (JS and CSS, not only footer). Optional game initialization is isolated so failures cannot disable daily quizzes. Log actual initialization errors. Suspected v0.3.1 regression was mixed cached assets, not confirmed by browser logs.
+
+## Quiz persistence and UTC rollover (v0.3.3)
+Refresh quiz records before daily guesses and on storage events. Keep completed wins and prefer longer incomplete records. Storage keys and puzzle order are unchanged. A date change offers a manual reload to protect in-memory photos. Existing tabs retain their displayed challenge date until reloaded. Local storage provides no atomic locking for simultaneous writes.
