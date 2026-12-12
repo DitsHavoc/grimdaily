@@ -57,3 +57,46 @@ button{background:#192934;transition:background .18s,border-color .18s}
 @media(max-width:600px){.radar,.satellite{right:-26px}.hero h1,#objective{text-shadow:0 1px 5px #000}.readout{min-height:44px}}
 
 @media(min-width:601px){.sky svg{position:absolute;inset:0;width:100%;height:100%}}
+/* Tactical display */
+.conquest{background:linear-gradient(150deg,#182a33,#0a1119 75%);border-color:#415969}
+.conquest .top{gap:10px}
+#sector-toggle{font-size:13px}
+.sector-hud{margin:12px 0}
+.sector-hud>div{background:#07151c;border-color:#29434c;padding:8px 14px}
+.sector-hud strong{font-size:20px}
+.low #sector-meter{background:#ff815e}
+.low #sector-supply,#save-warning{color:#ffb495}
+.tactical{position:relative;overflow:hidden;isolation:isolate;padding:12px;border:1px solid #47616a;border-radius:10px;background-color:#06131b;background-image:linear-gradient(#81d7fa0b 1px,transparent 1px),linear-gradient(90deg,#81d7fa0b 1px,transparent 1px),radial-gradient(ellipse at 30% 35%,#19434688,transparent 64%);background-size:22px 22px,22px 22px,auto}
+.tactical:before,.tactical:after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.tactical:before{inset:-30%;background:repeating-radial-gradient(ellipse at 80% 65%,transparent 0 14px,#8dcdb41a 15px,transparent 16px 22px);transform:skew(-23deg,12deg)}
+.tactical:after{inset:0;background:linear-gradient(transparent 85%,#72fff412 99%,#8bf3ea33);animation:sweep 7s linear infinite}
+@keyframes sweep{from{transform:translateY(-100%)}to{transform:translateY(110%)}}
+#sector-board{position:relative;width:100%;aspect-ratio:560/460;padding:0;margin:4px auto;max-width:470px}
+.sector-row{display:contents}
+#sector-board .sector-tile{position:absolute;translate:-50% -50%;width:17%;height:23.5%;aspect-ratio:auto;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);opacity:1;background:#3b535e;isolation:isolate;font-size:clamp(17px,4vw,28px);line-height:1;color:#8ca7b2;padding-bottom:2%}
+.sector-tile:before{content:"";position:absolute;inset:1.5px;clip-path:inherit;z-index:-1;background:linear-gradient(140deg,#20333e,#0c1923)}
+.sector-tile:after{content:attr(data-coord);position:absolute;bottom:17%;font:600 clamp(8px,1.5vw,11px) monospace;letter-spacing:1px}
+#sector-board .available{color:#ffe4a9;background:#e7b560}
+.available:before{background:linear-gradient(135deg,#755427,#352916)}
+#sector-board .available:is(:hover,:focus-visible,.selected){color:#0c1b22;background:#fff8c5}
+.available:is(:hover,:focus-visible,.selected):before{background:#ffcf79}
+#sector-board .captured{background:#79ebcb;color:#91ffe1}
+.captured:before{background:radial-gradient(#0a4140,#156259)}
+#sector-board .lost{background:#d76f60;color:#ffc1ab}
+.lost:before{background:repeating-linear-gradient(125deg,#452124 0 6px,#54252a 6px 10px)}
+#sector-board svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:#b6fff2;stroke-width:5;stroke-dasharray:7 8;filter:drop-shadow(0 0 4px #00f7cd);animation:flow 1.2s linear infinite}
+#sector-board .captured{font-size:0}
+.captured:after{content:'✓ ' attr(data-coord);bottom:19%}
+@keyframes flow{to{stroke-dashoffset:-30}}
+#sector-board .resolved{animation:secure .65s ease-out}
+@keyframes secure{0%{scale:.6;filter:brightness(4)}55%{scale:1.1;filter:brightness(1.8)}}
+.sector-legend{color:#bed1df}
+#sector-status{margin:12px 0}
+#sector-feedback{min-height:0}
+.conquest[data-outcome="victory"] .tactical{border-color:#7afcda;box-shadow:inset 0 0 42px #47ffda26}
+.conquest[data-outcome="victory"] .captured{animation:celebrate 1.3s ease-out}
+@keyframes celebrate{45%{filter:brightness(2.4)}}
+.conquest:not([data-outcome=""]) #sector-status{padding:15px 6px;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(90deg,transparent,#2a605c,transparent);color:#c9fff2;animation:unfold .75s ease-out}
+.conquest[data-outcome="defeat"] #sector-status{background:linear-gradient(90deg,transparent,#662e30,transparent);color:#ffd7c8}
+@keyframes unfold{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
+@media(max-width:550px){.conquest{padding:10px}.tactical{padding:7px}.sector-hud>div{padding:7px}.sector-hud small{letter-spacing:1px}.conquest .top h2{font-size:19px}#sector-toggle{padding:7px}.sector-legend{font-size:10px}}

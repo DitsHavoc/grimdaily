@@ -16,8 +16,10 @@
 - Versioned assets, optional game isolation, quiz tab synchronisation and midnight notice.
 ## v0.4.0–0.4.1 — implemented
 - Interactive weekly campaign route, daily win tracking, weekly medals, orbital motion and pause control.
+## v0.4.2 — implemented
+- Sector Conquest visual upgrade, animated supply network and protection against stale tabs and storage failures.
 ## Next priorities (proposed)
-1. Protect Sector Conquest against stale tabs and blocked storage. Freeze board pool order before expanding content. Check mobile layouts and mixed assets.
+1. Freeze board pool order before expanding content. Check mobile layouts and mixed assets.
 2. Add medal history, varied objectives and spoiler-free campaign sharing.
 3. Prototype Vox Decoder as a deduction game. In parallel, verify draft clues and assemble a small rights-cleared Model Detective pilot with permission records.
 ## Further v0.4 releases — planned

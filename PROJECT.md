@@ -1,5 +1,5 @@
 # GrimDaily — project specification
-Version: 0.4.1 (prototype; deployment status tracked in Render)
+Version: 0.4.2 (prototype; deployment status tracked in Render)
 
 ## Purpose
 Independent tabletop gaming destination, initially Warhammer 40,000. Combine knowledge, tactics, deduction and progression; avoid becoming just another trivia site. Short daily puzzles, unlimited practice, repeat visits, shareable results. Aim for low-cost operation and eventual advertising or sponsorship revenue.
@@ -40,3 +40,6 @@ Refresh quiz records before daily guesses and on storage events. Keep completed 
 
 ## The Ashen Reach (v0.4.0)
 Independent campaign module in index.html reads existing daily saves. Monday to Sunday UTC, any daily quiz win or daily Sector Conquest victory secures one sector per date. Three, five and seven days award bronze, silver and gold for the displayed week. No archive UI yet. Select a day to inspect the record. Original inline SVG and CSS motion honour reduced motion and a local grimdaily-motion preference. Keep the campaign optional and the quiz date element in place.
+
+## Sector display (v0.4.2)
+The point-up hex layout matches the existing odd-row offsets. SVG links join captured neighbours using the same coordinates as the buttons. Supply lines, scans, capture and result animations respect motion settings. Training and daily runs remain separate. Check newer saved move counts before resolving a daily answer and on storage events. Failed writes retain this tab’s run across training and display a warning. Simultaneous writes are still not atomic.

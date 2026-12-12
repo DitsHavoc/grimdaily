@@ -1,4 +1,8 @@
 # Changelog
+## 0.4.2 — 2026-12-12
+- Added tactical terrain, hex coordinates, animated supply links, low supply colour, capture and outcome effects. Board rules and daily seeds unchanged.
+- Protected newer daily moves from stale tabs and retained in-memory progress during storage failures.
+- Simulated victories, blocked routes, training isolation, stale answers, failed storage, reloads, UTC rollover, quiz rotation and weekly medals. Mobile visual checks pending.
 ## 0.4.1 — 2026-12-12
 - Embedded the orbital SVG and independent campaign module after live checks showed missing campaign assets.
 ## 0.4.0 — 2026-12-12

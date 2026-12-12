@@ -113,7 +113,23 @@ function initConquest(){
     return {tiles:Array(count).fill(0),ids:picks.map(q=>q.id),supply:startSupply,outcome:'',moves:0};
   }
   function load(){try{const old=JSON.parse(localStorage.getItem(key)||'null');if(old&&old.tiles.length===count&&old.ids.length===count&&old.ids.every(id=>pool.some(q=>q.id===id)))return old;}catch{}return fresh();}
-  function save(){if(!training)try{localStorage.setItem(key,JSON.stringify(run));}catch{}}
+  let dailyRun,writeFailed=false;
+  function save(){
+    if(training)return;
+    dailyRun=run;
+    try{localStorage.setItem(key,JSON.stringify(run));writeFailed=false;}
+    catch{writeFailed=true;}
+  }
+  function syncBoard(){
+    if(training)return false;
+    const latest=load();
+    if(latest.moves<=run.moves)return false;
+    run=dailyRun=latest;
+    selected=-1;
+    $('sector-feedback').textContent='Board updated from another tab. Select a sector to continue.';
+    draw();
+    return true;
+  }
   function neighbours(i){
     const r=Math.floor(i/size),c=i%size;
     // Offset rows make a hex-style six-neighbour grid.
@@ -132,7 +148,35 @@ function initConquest(){
     if([...reachable(false)].some(i=>i%size===size-1))run.outcome='victory';
     else if(run.supply<=0||![...reachable(true)].some(i=>i%size===size-1))run.outcome='defeat';
   }
+  // Board units use a 560 × 460 viewBox, shared by the tiles and supply overlay.
+  function centre(i){
+    const r=Math.floor(i/size);
+    return [55+100*(i%size)+50*(r%2),62+84*r];
+  }
+  function supplyLines(){
+    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('viewBox','0 0 560 460');
+    svg.setAttribute('aria-hidden','true');
+    const links=[];
+    for(let i=0;i<count;i++){
+      if(run.tiles[i]!==1)continue;
+      const [x,y]=centre(i);
+      const ends=neighbours(i).filter(j=>j>i&&run.tiles[j]===1).map(centre);
+      if(i%size===0)ends.push([0,y]);
+      if(i%size===size-1)ends.push([560,y]);
+      for(const [a,b] of ends)links.push('M'+x+' '+y+'L'+a+' '+b);
+    }
+    if(links.length){
+      const path=document.createElementNS(svg.namespaceURI,'path');
+      path.setAttribute('d',links.join(' '));
+      svg.append(path);
+      board.append(svg);
+    }
+  }
   function draw(){
+    if($('save-warning'))$('save-warning').hidden=training||!writeFailed;
+    panel.dataset.outcome=run.outcome;
+    panel.classList.toggle('low',run.supply<=3&&!run.outcome);
     $('sector-mode').textContent=training?'TRAINING SIMULATION':'DAILY OPERATION';
     $('sector-toggle').textContent=training?'Return to daily':'Training mode';
     $('sector-supply').textContent=run.supply+' / '+startSupply;
@@ -147,12 +191,18 @@ function initConquest(){
         b.className='sector-tile '+(t===1?'captured':t===2?'lost':canAttack(i)?'available':'locked')+(selected===i?' selected':'');
         b.textContent=t===1?'✓':t===2?'×':({character:'♜',unit:'◆',weapon:'⚔',faction:'⬡'}[q.mode]||'?');
         b.setAttribute('aria-label','Sector '+(i+1)+', '+q.mode+', '+(t===1?'captured':t===2?'lost':canAttack(i)?'available':'locked'));
+        const [x,y]=centre(i);
+        b.style.left=x/560*100+'%';
+        b.style.top=y/460*100+'%';
+        b.dataset.coord=String.fromCharCode(65+r)+(c+1);
         b.disabled=!canAttack(i);
-        b.onclick=()=>{selected=i;draw();showQuestion();};row.append(b);
+        b.onclick=()=>{selected=i;draw();showQuestion();
+          $('sector-question').scrollIntoView({block:'nearest'});};row.append(b);
       }
       board.append(row);
     }
-    $('sector-status').textContent=run.outcome==='victory'?'VICTORY — supply route secured!':run.outcome==='defeat'?'DEFEAT — operation failed.':selected>=0?'Answer correctly to secure this sector.':'Select a highlighted sector to advance.';
+    supplyLines();
+    $('sector-status').textContent=run.outcome==='victory'?'VICTORY — supply route secured!':run.outcome==='defeat'?(run.supply?'DEFEAT — route blocked':'DEFEAT — supply exhausted'):selected>=0?'Answer correctly to secure this sector.':'Select a highlighted sector to advance.';
     $('sector-share').hidden=training||!run.outcome;
     $('sector-restart').hidden=!training;
     if(selected<0||run.outcome)$('sector-question').hidden=true;
@@ -164,25 +214,30 @@ function initConquest(){
     const distractors=shuffle(pool.filter(x=>x.mode===q.mode&&x.id!==q.id),rng).slice(0,3);
     const options=shuffle([q,...distractors],rng);
     $('sector-question').hidden=false;
+    $('sector-question').firstElementChild.textContent='INTERCEPT / '+String.fromCharCode(65+Math.floor(selected/5))+(selected%5+1)+' · '+q.mode.toUpperCase();
     $('sector-clue').textContent=q.clues[1]+' '+q.clues[2]+' '+q.clues[3];
     $('sector-options').replaceChildren();
     for(const choice of options){
       const b=document.createElement('button');b.type='button';b.textContent=choice.answer;
       b.onclick=()=>{
-        if(!canAttack(selected))return;
+        if(syncBoard()||!canAttack(selected))return;
         const i=selected;run.moves++;run.supply--;
         run.tiles[i]=choice.id===q.id?1:2;
         $('sector-feedback').textContent=choice.id===q.id?'Sector captured.':'Sector lost. Correct answer: '+q.answer;
         selected=-1;check();save();draw();
         if(!training)window.dispatchEvent(new Event('daily-progress'));
-        board.querySelectorAll('.sector-tile')[i]?.classList.add('resolved');
+        const tile=board.querySelectorAll('.sector-tile')[i];
+        tile.classList.add('resolved');
+        if(run.outcome)$('sector-status').scrollIntoView({block:'nearest'});
+        else tile.scrollIntoView({block:'nearest'});
       };
       $('sector-options').append(b);
     }
   }
   function resetFeedback(){$('sector-feedback').textContent='';selected=-1;}
-  run=load();
-  $('sector-toggle').onclick=()=>{training=!training;resetFeedback();run=training?fresh():load();draw();};
+  run=dailyRun=load();
+  window.addEventListener('storage',event=>{if(event.key===key)syncBoard();});
+  $('sector-toggle').onclick=()=>{training=!training;resetFeedback();run=training?fresh():dailyRun;syncBoard();draw();};
   $('sector-restart').onclick=()=>{round++;resetFeedback();run=fresh();draw();};
   $('sector-share').onclick=async()=>{
     const rows=Array.from({length:size},(_,r)=>run.tiles.slice(r*size,r*size+size).map(t=>t===1?'🟩':t===2?'🟥':'⬛').join('')).join('\n');
