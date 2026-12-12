@@ -78,7 +78,7 @@ async function init(){const response=await fetch('./questions.json');if(!respons
 if(!practice)syncQuiz();
 const g=$('guess').value.trim(),s=state(),q=question();
 if(s.won||s.guesses.length>=5){render();return;}
-if(!normalize(g))return;s.guesses.push(g);s.won=resolveGuess(g,catalogue.filter(item=>item.mode===mode))?.id===q.id;if(!practice)persist();$('guess').value='';render();};$('share').onclick=async()=>{const s=state();const msg='GrimDaily '+day+' · '+modes[mode]+'\n'+(s.won?s.guesses.length:'X')+'/5 '+'🟥'.repeat(s.guesses.length-(s.won?1:0))+(s.won?'🟩':'')+'\n'+location.origin+location.pathname;try{await navigator.clipboard.writeText(msg);$('share').textContent='Copied!';}catch{window.prompt('Copy your result',msg);}};render();
+if(!normalize(g))return;s.guesses.push(g);s.won=resolveGuess(g,catalogue.filter(item=>item.mode===mode))?.id===q.id;if(!practice){persist();window.dispatchEvent(new Event('daily-progress'));}$('guess').value='';render();};$('share').onclick=async()=>{const s=state();const msg='GrimDaily '+day+' · '+modes[mode]+'\n'+(s.won?s.guesses.length:'X')+'/5 '+'🟥'.repeat(s.guesses.length-(s.won?1:0))+(s.won?'🟩':'')+'\n'+location.origin+location.pathname;try{await navigator.clipboard.writeText(msg);$('share').textContent='Copied!';}catch{window.prompt('Copy your result',msg);}};render();
   window.addEventListener('storage',event=>{
     if(event.key===storageKey){syncQuiz();render();}
   });
@@ -174,6 +174,8 @@ function initConquest(){
         run.tiles[i]=choice.id===q.id?1:2;
         $('sector-feedback').textContent=choice.id===q.id?'Sector captured.':'Sector lost. Correct answer: '+q.answer;
         selected=-1;check();save();draw();
+        if(!training)window.dispatchEvent(new Event('daily-progress'));
+        board.querySelectorAll('.sector-tile')[i]?.classList.add('resolved');
       };
       $('sector-options').append(b);
     }

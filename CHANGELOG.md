@@ -1,4 +1,8 @@
 # Changelog
+## 0.4.0 — 2026-12-12
+- Added The Ashen Reach, a seven-day campaign derived from existing quiz and Conquest wins. No migration.
+- Original planet and animated orbital display, selectable sectors, weekly medals, clue and sector feedback, saved pause control and reduced motion support.
+- Node simulations covered medals, Monday reset, motion preference, quiz rotation, persistence and practice. Mobile rendering requires device verification.
 ## 0.3.3 — 2026-12-12
 - Fixed stale tabs overwriting other quiz wins on sequential guesses. Keep save warnings visible after rendering.
 - Added a UTC date change prompt and corrected singular clue wording.

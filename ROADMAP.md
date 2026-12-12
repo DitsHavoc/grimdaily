@@ -14,11 +14,13 @@
 - Public daily catalogue awaits image clearance; target 500 actual miniatures/box images
 ## v0.3.2–0.3.3 — implemented
 - Versioned assets, optional game isolation, quiz tab synchronisation and midnight notice.
+## v0.4.0 — implemented
+- Interactive weekly campaign route, daily win tracking, weekly medals, orbital motion and pause control.
 ## Next priorities (proposed)
 1. Protect Sector Conquest against stale tabs and blocked storage. Freeze board pool order before expanding content. Check mobile layouts and mixed assets.
-2. Add a weekly campaign map with daily quiz and Conquest objectives, persistent medals and spoiler-free sharing. Derive progress from existing daily records and exclude training.
+2. Add medal history, varied objectives and spoiler-free campaign sharing.
 3. Prototype Vox Decoder as a deduction game. In parallel, verify draft clues and assemble a small rights-cleared Model Detective pilot with permission records.
-## v0.4 — planned
+## Further v0.4 releases — planned
 - Fact-check bank and add source metadata; further expansion
 - Vox Decoder, Orbital Strike, Minefield and Auspex attribute matching; prioritise distinct game loops
 - Later: Void Expedition, Crusade deckbuilding, Galactic Dominion, achievements and collection progression
